@@ -354,12 +354,13 @@ public class BazaarGuiApp {
             capitalResultLabel.setText("Invalid capital amount");
         }
     }
-    private static String getApiKey() {
+    private static String getApiKey() { 
         String apiKey = System.getenv("HYPIXEL_API_KEY");
         if (apiKey != null) {
             return apiKey;
         }
-
+// From what I can tell an API key is not needed for the bazaar endpoint, 
+// but this can be useful for future expansion
         return System.getProperty("apiKey", "64bd424e-ccb0-42ed-8b66-6e42a135afb4"); // arbitrary key, replace with your own to test or use the property
     }
 }
